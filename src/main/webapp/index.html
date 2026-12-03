@@ -2,7 +2,7 @@
 <html>
 <head>
 <meta charset="UTF-8">
-<link rel="stylesheet" href="estilos.css">
+<link rel="stylesheet" href="estilos.css" type="text/css">
 </head>
 <body>
 	<header>
@@ -30,7 +30,9 @@
 				</td>
 				<td>
 					<aside>
-						<img src="imagen1.png">
+						<img src="imagen1.png" onmouseout="this.src='imagen1.png'"
+							onmouseover="this.src='imagen2.png'"
+							onclick="this.src='imagen3.png'" />
 					</aside>
 				</td>
 
@@ -38,7 +40,10 @@
 		</table>
 	</section>
 	<footer>
-	<p>Ricardo Sánchez Almoguera - <a href="mailto:ricardo.salmoguera@alumnos.upm.es">ricardo.salmoguera@alumnos.upm.es</a></p>
+		<p>
+			Ricardo Sánchez Almoguera - <a
+				href="mailto:ricardo.salmoguera@alumnos.upm.es">ricardo.salmoguera@alumnos.upm.es</a>
+		</p>
 	</footer>
 </body>
 </html>
