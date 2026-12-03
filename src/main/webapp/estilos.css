@@ -16,5 +16,24 @@ header, nav, section {
 	margin-bottom: 1px;
 	color: black;
 }
-footer {background: #eee; text-align: center;}
-nav a {margin: 0px 10px 0px 0px;}
+
+footer {
+	background: #eee;
+	text-align: center;
+}
+
+nav a {
+	margin: 0px 10px 0px 0px;
+}
+input[type=text]{
+	border-style: inset;
+}
+select{
+	background-color: #eee;
+}
+@media only screen and (max-width: 600px){
+	header,
+	footer{
+	display: none;
+	}
+}
